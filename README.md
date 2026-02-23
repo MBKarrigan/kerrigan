@@ -10,6 +10,9 @@ Owner of <a href="https://karrigan.me">karrigan.me</a>
 
 Actively learning programming languages and frameworks. You can see them below.
  <div align="center" style="border-radius: 10px;">
+
+## Donate:
+![Donate](https://img.shields.io/liberapay/patrons/kerrigan.svg?logo=liberapay)
    
 ## Languages:
 ![CPP](https://img.shields.io/badge/C%2B%2B-red?style=for-the-badge&logo=cplusplus&logoColor=%23fff&color=%23000)
