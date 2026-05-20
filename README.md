@@ -15,17 +15,16 @@ Actively learning programming languages and frameworks. You can see them below.
 ![Donate](https://img.shields.io/liberapay/patrons/kerrigan.svg?logo=liberapay)
    
 ## Languages:
+![Rust](https://img.shields.io/badge/Rust-red?style=for-the-badge&logo=rust&logoColor=%23fff&color=%23000)
+![Go](https://img.shields.io/badge/Go-red?style=for-the-badge&logo=go&logoColor=%23fff&color=%23000)
 ![CPP](https://img.shields.io/badge/C%2B%2B-red?style=for-the-badge&logo=cplusplus&logoColor=%23fff&color=%23000)
 ![Python](https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python&logoColor=%23fff)
-![JS](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript&logoColor=%23fff&color=%23000)
-![dotNET](https://img.shields.io/badge/.NET-black?style=for-the-badge&logo=dotnet&logoColor=%23fff&color=%23000)
 ![HTML5](https://img.shields.io/badge/HTML5-black?style=for-the-badge&logo=html5&logoColor=%23fff&color=%23000)
 
 ## Frameworks:
 ![MongoDB](https://img.shields.io/badge/MongoDB-black?style=for-the-badge&logo=mongodb&logoColor=%23fff)
 ![MySQL](https://img.shields.io/badge/MySQL-black?style=for-the-badge&logo=mysql&logoColor=%23fff)
 ![FastAPI](https://img.shields.io/badge/FastAPI-black?style=for-the-badge&logo=fastapi&logoColor=%23fff&color=%23000)
-![React](https://img.shields.io/badge/React-black?style=for-the-badge&logo=react&logoColor=%23fff)
 
 ## You can contact me by
 <a href="mailto:mb_karrigan@yahoo.som">![Static Badge](https://img.shields.io/badge/Email-white?style=for-the-badge&logo=gmail&logoColor=%23EA4335)</a>
