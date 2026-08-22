@@ -6,7 +6,7 @@ Yes, this is name of one of main characters from StarCraft.
   
 Love Sarah</h3>
 ## About
-Owner of <a href="https://karrigan.me">karrigan.me</a>
+Owner of <a href="https://isodev.net">ISOdev.net</a>
 
 Actively learning programming languages and frameworks. You can see them below.
  <div align="center" style="border-radius: 10px;">
